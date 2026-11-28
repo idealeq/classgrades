@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>物理成績查詢系統 - 正在前往...</title>
+  <script>
+    // 請將下方網址替換為您「原版 GAS 網頁應用程式」的 /exec 網址
+    const GAS_WEBAPP_URL = "https://script.google.com/macros/s/AKfycbyWMmbilmSXl5vxZS9dHwGVqVxZB40Fztr34SFYEnDNTM4So4wLiSUWfI8jRq_Xlmn1/exec";
+    window.location.replace(GAS_WEBAPP_URL);
+  </script>
+</head>
+<body style="font-family: sans-serif; text-align: center; padding-top: 60px; color: #475569;">
+  <p>正在前往物理成績查詢系統，請稍候...</p>
+  <p><a id="fallbackLink" href="#" style="color: #4f46e5;">若畫面未自動跳轉，請點此進入</a></p>
+  <script>
+    document.getElementById("fallbackLink").href = GAS_WEBAPP_URL;
+  </script>
+</body>
+</html>
